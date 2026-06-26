@@ -1,0 +1,10 @@
+# Claude Code local config
+.claude/
+
+# Dev/preview artifacts (not needed for deployment)
+.thumbnail
+screenshots/
+
+# OS / editor
+.DS_Store
+Thumbs.db
